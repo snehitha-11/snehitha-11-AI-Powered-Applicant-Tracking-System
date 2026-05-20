@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2563eb; /* Professional Blue */
+  --color-primary-light: #eff6ff;
+  --color-primary-dark: #1e40af;
+  
+  --color-secondary: #64748b; /* Slate for text */
+  --color-surface: #ffffff;
+  --color-background: #f8fafc;
+}
+
+:root {
+  --radius-xl: 1rem;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a; /* Slate 900 for premium contrast */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Professional Soft Gradient for headers */
+.bg-soft-blue {
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+}
+
+.bg-soft-indigo {
+  background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}

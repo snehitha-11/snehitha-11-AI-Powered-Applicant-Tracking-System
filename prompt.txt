@@ -1,0 +1,16 @@
+Hey chatgpt 
+i want to create an application for the above requirements 
+using google antigravity Imagine
+ you are experienced prompt engineer you have 20 years of experience
+ in prompting Here i want structured prompt for creating that the 
+frontend should be designed by using react js and the data should 
+be parsed by json 
+
+and the styling space should be same  make sure the the ui 
+should be clean and profeesional way
+and apply smooth transitions use light colors 
+the margins,spacing,padding should be same for entire
+ application and font weight,font style should be same
+
+and each every thing should be work fully functionality 
+every thing should be work properly

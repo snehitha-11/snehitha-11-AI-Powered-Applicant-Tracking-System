@@ -1,0 +1,71 @@
+Listed directory newr
+Viewed README.md:1-81
+
+Based on your project's architecture (React, Node.js, and Python NLP), here are the most frequently asked questions (FAQs) you might encounter during a project presentation, interview, or review.
+
+### 🚀 General & Architecture
+**1. What is the core objective of this platform?**
+> The platform is designed to automate the recruitment process using AI.
+ It allows candidates to upload resumes, extracts their skills using NLP,
+ and matches them against job descriptions posted by recruiters using a 
+scoring algorithm.
+
+**2. Why did you use a Microservice architecture (Node.js + Python)?**
+> We used **Node.js** for the main Backend API because it's excellent for
+ handling asynchronous I/O and user management. We used a separate 
+**Python (Flask)** service because Python has a superior ecosystem
+ for NLP (Natural Language Processing) and data science libraries (like spaCy) 
+which are essential for resume parsing.
+
+**3. How do the three services communicate?**
+> They communicate via **REST APIs**. The Frontend (React) talks to the Node.js
+ Backend. When a resume needs parsing or a job needs matching, the Node.js Backend 
+makes an internal HTTP request to the Python service and returns the result to the
+ Frontend.
+
+---
+
+### 🧠 AI & NLP (Python Service)
+**4. How does the resume parsing work?**
+> The Python service uses a library called **spaCy** (or similar NLP tools) to
+ perform "Entity Recognition." It scans the PDF text for patterns related to skills,
+ education, and years of experience. It then converts the unstructured text of a
+ resume into structured JSON data.
+
+**5. How is the "Match Score" calculated?**
+> The matching algorithm compares the **required skills** of a job against the
+ **extracted skills** of a candidate. It uses a weighted scoring system where 
+exact skill matches, related keywords, and total years of experience contribute 
+to a final percentage score (0-100%).
+
+---
+
+### 💻 Backend & Database
+**6. How is user authentication handled?**
+> We use **JWT (JSON Web Tokens)**. When a user logs in, the backend generates
+ a signed token. The frontend stores this token and sends it in the `Authorization` 
+header for every subsequent request to verify the user's identity and role 
+(Admin, Recruiter, or Candidate).
+
+**7. What database are you using and why?**
+> We are using **PostgreSQL** (with Sequelize ORM). It is a relational database 
+which is perfect for this project because we have complex relationships between
+ Users, Jobs, Resumes, and Skills that require data integrity and structured queries.
+
+---
+
+### 🛠️ Challenges & Future Scope
+**8. What was the biggest technical challenge?**
+> One major challenge was handling different PDF formats, as every resume layout
+ is unique. Another was ensuring the Python and Node.js services remained 
+synchronized and handled errors gracefully if one service went offline.
+
+**9. How could you improve the AI matching in the future?**
+> Future improvements could include using **Large Language Models (LLMs)** like
+ GPT-4 for deeper semantic understanding, or implementing **Machine Learning** to 
+learn from recruiter hiring patterns to improve the quality of matches over time.
+
+**10. Is the system secure?**
+> Yes, we implement several security layers: password hashing (using **bcrypt**),
+ role-based access control (RBAC) to ensure candidates can't see recruiter data,
+ and JWT for secure session management.
